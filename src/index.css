@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  /* Base Colors */
+  --color-bg: #fff8f0;        /* creamy warm background */
+  --color-headline: #3b1f0f;  /* coklat saus takoyaki */
+  --color-paragraph: #6e4b3a; /* coklat lebih soft */
+
+  /* Accent Colors */
+  --color-primary: #d62828;   /* merah Jepang */
+  --color-secondary: #f77f00; /* orange street food */
+  --color-tertiary: #2a9d8f;  /* hijau aonori */
+
+  /* UI / Utility */
+  --color-stroke: #3b1f0f;    
+  --color-highlight: #fcbf49; /* golden takoyaki glow */
+}
